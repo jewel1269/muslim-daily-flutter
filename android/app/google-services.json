@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "885872427578",
+    "project_id": "muslim-daily-7ff89",
+    "storage_bucket": "muslim-daily-7ff89.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:885872427578:android:b4b410ed0d1aede070eb03",
+        "android_client_info": {
+          "package_name": "com.example.muslim_daily"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoLjpCEZlkYo7gO4ggkxGhfUdUIrQ5_68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
